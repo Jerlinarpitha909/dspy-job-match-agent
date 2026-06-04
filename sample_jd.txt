@@ -1,0 +1,14 @@
+Data Engineer
+
+Required Skills:
+Python
+SQL
+Snowflake
+AWS
+
+Preferred Skills:
+Airflow
+Docker
+
+Experience:
+0-2 years
